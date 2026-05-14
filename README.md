@@ -1,19 +1,25 @@
 # Money — An Independent Research Document
 
-A 40-page personal research project exploring money through both economic and psychological lenses. The document synthesizes ideas across multiple disciplines into a single structured narrative on what money is, how it evolved, and how it shapes human behavior and decision-making.
+A personal research project exploring money through economic and psychological lenses. The document synthesizes ideas across multiple disciplines into a single structured narrative on what money is, how it evolved, and how it shapes human behavior and decision-making.
 
-> **Language:** the document is written in Persian.
+> **Length:** 26 pages, six parts, with table of contents.
+> **Language:** English.
 
 ## Topics Covered
 
-- The historical evolution of money — from barter to commodity money to fiat currency.
-- Core economic theories on the role and function of money.
-- Psychological and behavioral perspectives on money: motivation, perception, and decision-making.
-- The intersection of economic incentives and individual behavior.
+The document is organized into six parts:
 
-## File
+1. **The History of Money** — from barter to commodity money to fiat currency.
+2. **Money and the Banking System** — central banks, commercial banks, fractional reserves, fiscal and monetary policy.
+3. **Personal Money Management** — earning power, budgeting, saving, debt, and investing.
+4. **Systems and Terms** — inflation, deflation, exchange rates, financial crises, inequality.
+5. **The Future of Money** — open banking, neobanks, real-time payments, Bitcoin, smart contracts, CBDCs.
+6. **The Psychology of Money** — prospect theory, loss aversion, anchoring, hedonic adaptation, and behavioral mistakes.
 
-- [`Money.pdf`](./Money.pdf) — the full research document.
+## Files
+
+- [`Money.pdf`](./Money.pdf) — the compiled document.
+- [`Money.tex`](./Money.tex) — LaTeX source. Compile with `pdflatex Money.tex` (run twice for the table of contents).
 
 ## About
 

@@ -14,3 +14,11 @@ $RECYCLE.BIN/
 *.tmp
 *.bak
 *.log
+
+# LaTeX build artifacts
+*.aux
+*.toc
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
