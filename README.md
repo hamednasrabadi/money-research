@@ -19,7 +19,7 @@ The document is organized into six parts:
 ## Files
 
 - [`Money.pdf`](./Money.pdf) — the compiled document.
-- [`Money.tex`](./Money.tex) — LaTeX source. Compile with `pdflatex Money.tex` (run twice for the table of contents).
+- [`Money.tex`](./Money.tex) — LaTeX source.
 
 ## About
 
